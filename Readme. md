@@ -1,0 +1,24 @@
+## ☁️ Cloud Deployment (AWS)
+
+To earn extra deployment points, the backend of this application is deployed on **AWS**.
+
+### Architecture
+- **Backend:** AWS EC2 (Ubuntu) + Gunicorn + Nginx
+- **Database:** AWS RDS (PostgreSQL)
+- **Frontend:** Vercel (Next.js)
+
+### AWS Backend Deployment Details
+- EC2 Instance Type: t2.micro (Free Tier)
+- OS: Ubuntu 22.04
+- Web Server: Nginx
+- Application Server: Gunicorn
+- Database: PostgreSQL (AWS RDS)
+
+### Live AWS Backend URL
+http://<EC2_PUBLIC_IP>/api/
+
+### Environment Variables (Production)
+```env
+DEBUG=False
+DATABASE_URL=postgres://user:password@rds-endpoint:5432/dbname
+ALLOWED_HOSTS=<EC2_PUBLIC_IP>
